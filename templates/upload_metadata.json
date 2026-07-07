@@ -1,0 +1,8 @@
+{
+  "title": "{{title}} #shorts",
+  "description": "Generated with an AI-assisted Shorts pipeline. Review facts and sources before publication.",
+  "privacy": "private",
+  "tags": ["shorts"],
+  "made_for_kids": false,
+  "requires_human_review": true
+}

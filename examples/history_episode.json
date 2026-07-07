@@ -1,0 +1,27 @@
+{
+  "series": "history-shorts-demo",
+  "title": "The Night a Signal Changed a City",
+  "topic": "A concise educational history short about a turning-point communication event",
+  "audience": "general viewers, family friendly",
+  "language": "en",
+  "target_duration_seconds": 65,
+  "publish": {
+    "privacy": "private",
+    "title_template": "{{title}} #shorts",
+    "description": "Educational AI-assisted short. Generated from a reproducible pipeline template.",
+    "tags": ["history", "education", "shorts", "ai-video"]
+  },
+  "beats": [
+    "Open with a question that creates curiosity.",
+    "Set up the historical context in one sentence.",
+    "Reveal the key decision or signal.",
+    "Explain the consequence.",
+    "Close with why it still matters."
+  ],
+  "visual_style": "warm historical illustration, cinematic lighting, no visible text",
+  "safety": {
+    "no_visible_text": true,
+    "no_graphic_violence": true,
+    "cite_sources_before_publication": true
+  }
+}

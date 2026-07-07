@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.token
+*token*.json
+*oauth*.json
+*credential*.json
+*secret*.json
+cookies.json
+client_secret*.json
+
+# Generated media / local state
+build/
+data/
+outputs/
+rendered/
+generated/
+video_assets/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.srt
+*.vtt
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

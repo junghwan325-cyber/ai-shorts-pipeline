@@ -1,0 +1,26 @@
+{
+  "series": "your-series-name",
+  "title": "Episode title",
+  "topic": "What this short is about",
+  "audience": "target audience",
+  "language": "en",
+  "target_duration_seconds": 65,
+  "publish": {
+    "privacy": "private",
+    "title_template": "{{title}} #shorts",
+    "description": "Short description",
+    "tags": ["shorts"]
+  },
+  "beats": [
+    "Hook",
+    "Setup",
+    "Turn",
+    "Consequence",
+    "Meaning"
+  ],
+  "visual_style": "style guide, no visible text",
+  "safety": {
+    "no_visible_text": true,
+    "cite_sources_before_publication": true
+  }
+}
